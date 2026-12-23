@@ -253,6 +253,7 @@ Entries are tagged by license model: `OSS` (open source), `Free` (free of charge
 ### Lookups and cleanup
 
 - [betterbib](https://github.com/texworld/betterbib) - Command-line tools for improving and syncing BibTeX files. `OSS`
+- [checkcitations](https://checkcitations.com/bibtex-checker/) - Browser-side .bib validator that checks required fields, duplicate keys, bibliographic metadata, and retractions against Crossref, OpenAlex, DataCite, and Retraction Watch. `Freemium`
 - [DBLP](https://dblp.org) - Computer science bibliography with one-click BibTeX export. `Free`
 - [doi2bib](https://www.doi2bib.org) - Converts a DOI, arXiv ID or PMID into a BibTeX entry. `Free`
 - [rebiber](https://github.com/yuchenlin/rebiber) - Updates arXiv-based BibTeX entries with the official published versions. `OSS`
