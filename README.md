@@ -15,7 +15,7 @@ Entries are tagged by license model: `OSS` (open source), `Free` (free of charge
 - [Modern Alternatives & Companions](#modern-alternatives--companions) (8)
 - [Converters](#converters) (7)
 - [Math, Equations & OCR](#math-equations--ocr) (14)
-- [Tables](#tables) (6)
+- [Tables](#tables) (7)
 - [Diagrams, Plots & Graphics](#diagrams-plots--graphics) (22)
 - [Linters, Formatters & Checkers](#linters-formatters--checkers) (11)
 - [Bibliography](#bibliography) (15)
@@ -177,6 +177,7 @@ Entries are tagged by license model: `OSS` (open source), `Free` (free of charge
 ## Tables
 
 - [booktabs](https://ctan.org/pkg/booktabs) - Package for publication-quality table rules and spacing. `OSS`
+- [CiteFlow CSV to LaTeX Booktabs](https://citeflow-web-hub.vercel.app/tools/csv-to-latex-booktabs) - Browser tool that converts CSV, Excel TSV, or Markdown tables into LaTeX booktabs tables with optional siunitx alignment. `Free`
 - [Excel2LaTeX](https://ctan.org/pkg/excel2latex) - Excel add-in that converts selected cells to LaTeX tabular code. `OSS`
 - [LaTeX Table Editor](https://www.latex-tables.com) - Online table editor with import from spreadsheets and LaTeX/CSV export. `Freemium`
 - [pgfplotstable](https://ctan.org/pkg/pgfplotstable) - Package that typesets numeric tables from CSV and other data files with rounding and formatting. `OSS`
